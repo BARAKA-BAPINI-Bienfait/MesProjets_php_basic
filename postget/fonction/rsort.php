@@ -1,0 +1,9 @@
+<?php
+$tab1=array(
+    '1'=>'paluku',
+    '2'=>'sam',
+    '3'=>'bapini',
+    '4'=>'felicite'
+    );
+rsort($tab1);
+print_r($tab1);
